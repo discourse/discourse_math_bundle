@@ -1,0 +1,14 @@
+{
+  "name": "discourse_math_bundle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fetch MathJax and KaTeX packages for bundling",
+  "dependencies": {
+    "mathjax": "4.1.0",
+    "@mathjax/mathjax-newcm-font": "4.1.0",
+    "katex": "0.16.27"
+  },
+  "engines": {
+    "pnpm": ">=9"
+  }
+}
