@@ -25,8 +25,8 @@ Gem::Specification.new do |spec|
   # Include lib files
   spec.files = Dir["lib/**/*.rb"]
 
-  # Include all vendored assets
-  spec.files += Dir["vendor/assets/mathjax/**/*.{js,json,woff2}"]
+  # Include vendored assets explicitly to keep the gem payload intentional.
+  spec.files += Dir["vendor/assets/mathjax/**/*.{js,mjs,mts,json,woff2}"]
   spec.files += Dir["vendor/assets/katex/**/*.{js,css,woff,woff2}"]
 
   spec.require_paths = ["lib"]
