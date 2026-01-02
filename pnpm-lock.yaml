@@ -1,0 +1,49 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@mathjax/mathjax-newcm-font':
+        specifier: 4.1.0
+        version: 4.1.0
+      katex:
+        specifier: 0.16.27
+        version: 0.16.27
+      mathjax:
+        specifier: 4.1.0
+        version: 4.1.0
+
+packages:
+
+  '@mathjax/mathjax-newcm-font@4.1.0':
+    resolution: {integrity: sha512-n10AwYubUa2hyOzxSRzkwRrgCVns083zkentryXICMPKaWT/watfvK2sUk5D9Bow9mpDfoqb5EWApuUvqnlzaw==}
+
+  commander@8.3.0:
+    resolution: {integrity: sha512-OkTL9umf+He2DZkUq8f8J9of7yL6RJKI24dVITBmNfZBmri9zYZQrKkuXiKhyfPSu8tUhnVBB1iKXevvnlR4Ww==}
+    engines: {node: '>= 12'}
+
+  katex@0.16.27:
+    resolution: {integrity: sha512-aeQoDkuRWSqQN6nSvVCEFvfXdqo1OQiCmmW1kc9xSdjutPv7BGO7pqY9sQRJpMOGrEdfDgF2TfRXe5eUAD2Waw==}
+    hasBin: true
+
+  mathjax@4.1.0:
+    resolution: {integrity: sha512-53eDXzxk40pS2sdI6KDCPoreY95ADaGygbi41ExKmn3FYQ+QIdpquIU90eppecelzQjf74kpScyeplVPccnIJw==}
+
+snapshots:
+
+  '@mathjax/mathjax-newcm-font@4.1.0': {}
+
+  commander@8.3.0: {}
+
+  katex@0.16.27:
+    dependencies:
+      commander: 8.3.0
+
+  mathjax@4.1.0:
+    dependencies:
+      '@mathjax/mathjax-newcm-font': 4.1.0
