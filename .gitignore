@@ -1,6 +1,5 @@
 # Dependencies
 node_modules/
-pnpm-lock.yaml
 
 # Gem builds
 *.gem
@@ -13,6 +12,7 @@ vendor/
 
 # IDE
 .idea/
+.claude/
 *.swp
 *.swo
 *~
