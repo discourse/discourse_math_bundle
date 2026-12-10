@@ -169,6 +169,27 @@ def build_mathjax_manifest
     end
   end
 
+  # Dynamic font components for both HTML and SVG output.
+  %w[chtml svg].each do |output|
+    dynamic_src = File.join(mathjax_font_src, output, "dynamic")
+    dynamic_dest = File.join(
+      mathjax_dest, "fonts", "mathjax-newcm-font", output, "dynamic"
+    )
+
+    files = Dir.glob(File.join(dynamic_src, "*.js")).sort
+
+    if files.empty?
+      abort("Missing MathJax dynamic font components for #{output}")
+    end
+
+    files.each do |src|
+      manifest << {
+        src: src,
+        dest: File.join(dynamic_dest, File.basename(src))
+      }
+    end
+  end
+
   # Fonts from @mathjax/mathjax-newcm-font (chtml/woff2 -> woff-v2)
   fonts_src = File.join(mathjax_font_src, "chtml", "woff2")
   fonts_dest = File.join(mathjax_dest, "woff-v2")
